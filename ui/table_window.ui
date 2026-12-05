@@ -1,16 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <ui version="4.0">
  <class>TableWindow</class>
  <widget class="QMainWindow" name="TableWindow">
-  <property name="geometry"><rect><x>0</x><y>0</y><width>860</width><height>510</height></rect></property>
+  <property name="geometry"><rect><x>0</x><y>0</y><width>650</width><height>360</height></rect></property>
   <property name="windowTitle"><string>Таблица показаний</string></property>
   <widget class="QWidget" name="centralwidget">
    <layout class="QVBoxLayout" name="verticalLayout">
-    <property name="spacing"><number>14</number></property>
-    <property name="leftMargin"><number>26</number></property><property name="topMargin"><number>24</number></property>
-    <property name="rightMargin"><number>26</number></property><property name="bottomMargin"><number>24</number></property>
-    <item><widget class="QLabel" name="titleLabel"><property name="text"><string>Таблица показаний</string></property></widget></item>
-    <item><widget class="QLabel" name="descriptionLabel"><property name="text"><string>Тестовые данные. Каждое нажатие добавляет новую строку.</string></property></widget></item>
+    <property name="spacing"><number>8</number></property>
+    <property name="leftMargin"><number>12</number></property><property name="topMargin"><number>12</number></property>
+    <property name="rightMargin"><number>12</number></property><property name="bottomMargin"><number>12</number></property>
     <item><layout class="QHBoxLayout" name="buttonLayout">
      <item><widget class="QPushButton" name="readButton"><property name="text"><string>Считать данные</string></property></widget></item>
      <item><widget class="QPushButton" name="saveButton"><property name="text"><string>Сохранить</string></property></widget></item>
@@ -18,7 +16,7 @@
      <item><widget class="QLabel" name="countLabel"><property name="text"><string>Записей: 0</string></property></widget></item>
     </layout></item>
     <item><widget class="QTableWidget" name="tableWidget">
-     <property name="alternatingRowColors"><bool>true</bool></property>
+     <property name="alternatingRowColors"><bool>false</bool></property>
      <property name="editTriggers"><set>QAbstractItemView::NoEditTriggers</set></property>
      <property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property>
      <property name="rowCount"><number>0</number></property><property name="columnCount"><number>3</number></property>
@@ -31,6 +29,6 @@
    </layout>
   </widget>
  </widget>
- <resources/>
- <connections/>
+ <resources />
+ <connections />
 </ui>

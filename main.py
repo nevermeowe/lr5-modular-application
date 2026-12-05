@@ -1,12 +1,14 @@
 """Точка входа приложения. Запуск: python main.py."""
 import sys
 from PyQt5.QtWidgets import QApplication
+from PyQt5.QtGui import QFont
 from main_window import MainWindow
 
 
 def main():
     app = QApplication(sys.argv)
     app.setStyle('Fusion')
+    app.setFont(QFont('Tahoma', 10))
     app.setApplicationName('Мониторинг микроклимата')
     window = MainWindow()
     window.show()

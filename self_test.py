@@ -18,9 +18,9 @@ def verify(app, window):
     try:
         # У offscreen-платформы Qt на Windows нет системного списка шрифтов.
         if app.platformName() == 'offscreen':
-            for name in ['segoeui.ttf', 'segoeuib.ttf']:
+            for name in ['tahoma.ttf', 'tahomabd.ttf']:
                 QFontDatabase.addApplicationFont('C:/Windows/Fonts/' + name)
-            app.setFont(QFont('Segoe UI', 10))
+            app.setFont(QFont('Tahoma', 10))
         app.processEvents()
         window.grab().save(str(out / 'main_window.png'))
         QTest.mouseClick(window.tableButton, Qt.LeftButton)
